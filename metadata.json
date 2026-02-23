@@ -1,0 +1,5 @@
+{
+  "name": "Crazy Eights",
+  "description": "A classic card game where you match suits or ranks, with 8s as wild cards. Play against a smart AI in this responsive web version.",
+  "requestFramePermissions": []
+}
